@@ -1,0 +1,13 @@
+{
+  "name": "threshold-studio",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Offline-first browser toolkit for story-driven first-person horror environments",
+  "license": "MIT",
+  "scripts": {
+    "build": "node build.js",
+    "test": "node --test tests/*.test.js",
+    "check": "node --check src/core.js && node --check src/renderer.js && node --check src/app.js && node --check cli.js && node --test tests/*.test.js"
+  },
+  "engines": { "node": ">=20" }
+}
